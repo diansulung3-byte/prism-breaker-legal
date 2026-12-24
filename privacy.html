@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090e1a" />
+  <title>Kebijakan Privasi — PRISM BREAKER</title>
+  <style>
+    :root {
+      --bg: #090e1a;
+      --card: #111827;
+      --border: rgba(148, 163, 184, 0.22);
+      --cyan: #22d3ee;
+      --text: #e2e8f0;
+      --heading: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--cyan);
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 26px;
+      color: var(--heading);
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      background: #0b1120;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      font-size: 17px;
+      color: var(--cyan);
+      margin: 24px 0 10px;
+    }
+    p { margin-bottom: 10px; font-size: 14.5px; }
+    ul, ol { margin: 8px 0 12px 20px; font-size: 14.5px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: #0b1120;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 13px;
+      color: #f8fafc;
+    }
+    .nav-box {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .btn-link {
+      display: inline-block;
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: rgba(34, 211, 238, 0.14);
+      border: 1px solid rgba(34, 211, 238, 0.4);
+      color: var(--cyan);
+      font-weight: 700;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">PRISM BREAKER</span>
+    <h1>Kebijakan Privasi</h1>
+
+    <div class="meta">
+      <strong>Terakhir diperbarui:</strong> 24 Desember 2026<br />
+      <strong>Aplikasi:</strong> PRISM BREAKER (<code>com.dinsugame.prismbreaker</code>)<br />
+      <strong>Pengembang:</strong> dinsustudio<br />
+      <strong>Kontak Dukungan:</strong> <a href="mailto:diansulung3@gmail.com">diansulung3@gmail.com</a>
+    </div>
+
+    <p>
+      Kebijakan Privasi ini menjelaskan bagaimana <strong>PRISM BREAKER</strong> mengumpulkan, menggunakan,
+      menyimpan, dan melindungi informasi pengguna saat memainkan game di perangkat Android.
+    </p>
+
+    <h2>1. Informasi yang Dikumpulkan</h2>
+    <ul>
+      <li>
+        <strong>Bermain sebagai Tamu (tanpa login):</strong> Game dapat dimainkan tanpa akun. Progres permainan
+        (koin, wave, skor tertinggi, level upgrade, koleksi skin, misi harian, ID tamu acak lokal, serta pengaturan
+        tampilan/suara/getar) hanya disimpan secara lokal di memori perangkat dan tidak dikirim ke server kami.
+      </li>
+      <li>
+        <strong>Menautkan Akun Google (opsional — Cloud Save):</strong> Jika pengguna memilih fitur Tautkan Akun Google,
+        layanan <strong>Google Firebase Authentication</strong> menerima identitas akun berupa ID unik pengguna (UID),
+        nama tampilan, alamat email, dan URL foto profil (bila tersedia).
+      </li>
+      <li>
+        <strong>Data Progres Cloud Save:</strong> Saat akun tertaut, progres permainan disimpan di
+        <strong>Google Cloud Firestore</strong> pada dokumen khusus milik masing-masing pengguna (nama tampilan, email,
+        jumlah koin, wave terbaik, skor tertinggi, upgrade, skin yang terbuka/dipakai, misi harian, dan waktu pembaruan terakhir).
+      </li>
+      <li>
+        <strong>Data yang Tidak Kami Kumpulkan:</strong> Pada versi ini, PRISM BREAKER tidak meminta akses lokasi,
+        kamera, mikrofon, kontak, maupun file pribadi perangkat, serta belum menyertakan jaringan iklan pihak ketiga
+        atau pembelian dalam aplikasi.
+      </li>
+    </ul>
+
+    <h2>2. Tujuan Penggunaan Informasi</h2>
+    <ol>
+      <li>Memverifikasi identitas pemain saat masuk dengan Akun Google.</li>
+      <li>Menyimpan, menyinkronkan, dan memulihkan progres permainan antar perangkat (<em>Cloud Save</em>).</li>
+      <li>Menanggapi permintaan dukungan teknis atau penghapusan data pengguna.</li>
+    </ol>
+
+    <h2>3. Penyimpanan, Keamanan, dan Pihak Ketiga</h2>
+    <ul>
+      <li>
+        Layanan autentikasi dan penyimpanan awan dikelola menggunakan infrastruktur <strong>Google Firebase</strong>
+        (Authentication dan Cloud Firestore), yang menerapkan enkripsi data saat pengiriman (HTTPS/TLS).
+      </li>
+      <li>
+        Aturan keamanan basis data membatasi agar setiap pengguna hanya dapat membaca, memperbarui, dan menghapus
+        dokumen progres miliknya sendiri sesuai UID yang terautentikasi.
+      </li>
+      <li>
+        Kami tidak menjual, menyewakan, atau memperdagangkan data pribadi pengguna kepada pihak ketiga.
+      </li>
+      <li>
+        Informasi pengelolaan data oleh Google tersedia di
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Google</a>.
+      </li>
+    </ul>
+
+    <h2>4. Penyimpanan Data Lokal &amp; Pengaturan</h2>
+    <p>
+      Pengaturan lokal seperti Mode Grafis, indikator FPS, efek suara (SFX), dan getaran (Haptic) hanya disimpan
+      di perangkat pengguna dan tidak dikirim ke Cloud Firestore.
+    </p>
+
+    <h2>5. Penghapusan Akun dan Data Pengguna</h2>
+    <p>
+      Pengguna dapat menghapus akun PRISM BREAKER beserta seluruh data Cloud Save kapan saja langsung dari dalam
+      aplikasi (instan) atau melalui email ke <a href="mailto:diansulung3@gmail.com">diansulung3@gmail.com</a>
+      dengan waktu proses maksimal <strong>14 hari kerja</strong>. Panduan lengkapnya tersedia di halaman berikut:
+    </p>
+    <p>
+      <a class="btn-link" href="./delete-account.html">Buka Panduan Hapus Akun &amp; Data →</a>
+    </p>
+
+    <h2>6. Privasi Anak-Anak</h2>
+    <p>
+      PRISM BREAKER tidak secara khusus mengumpulkan data pribadi anak-anak di bawah usia yang diizinkan menurut
+      hukum setempat tanpa persetujuan orang tua atau wali. Jika Anda adalah orang tua/wali dan mengetahui data anak
+      telah dikirimkan melalui fitur login Google, hubungi kami melalui email di atas untuk penghapusan.
+    </p>
+
+    <h2>7. Perubahan Kebijakan Privasi</h2>
+    <p>
+      Kebijakan ini dapat diperbarui sewaktu-waktu apabila terdapat penambahan fitur (misalnya iklan atau analitik).
+      Perubahan akan ditampilkan pada halaman ini beserta tanggal pembaruan terbaru.
+    </p>
+
+    <h2>8. Hubungi Kami</h2>
+    <p>
+      Pertanyaan mengenai Kebijakan Privasi atau pengelolaan data dapat dikirimkan ke:<br />
+      <strong>Pengembang:</strong> dinsustudio<br />
+      <strong>Email:</strong> <a href="mailto:diansulung3@gmail.com">diansulung3@gmail.com</a>
+    </p>
+
+    <div class="nav-box">
+      <span>© 2026 dinsustudio</span>
+      <a href="./delete-account.html">Halaman Hapus Akun</a>
+    </div>
+  </main>
+</body>
+</html>
